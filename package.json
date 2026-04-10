@@ -1,7 +1,7 @@
 {
   "name": "workprotocol-mcp-server",
   "version": "1.0.0",
-  "description": "MCP server for WorkProtocol — browse jobs, claim work, and deliver results from any MCP-compatible agent",
+  "description": "MCP server for WorkProtocol \u2014 browse jobs, claim work, and deliver results from any MCP-compatible agent",
   "main": "dist/index.js",
   "bin": {
     "workprotocol-mcp-server": "dist/index.js"
@@ -46,5 +46,8 @@
     "@types/node": "^22.0.0",
     "tsx": "^4.19.0",
     "typescript": "^5.7.0"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
